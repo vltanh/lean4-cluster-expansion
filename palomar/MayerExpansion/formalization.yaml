@@ -38,12 +38,12 @@ sources:
     id: "Wiley, New York (1940)"
     type: "book"
     location: "https://archive.org/details/statisticalmecha029112mbp"
-    relationship: "formalizes"
+    relationship: "adapts"
     note: >-
       Chapter 13, pp. 277-292: the cluster integrals (13.5), the irreducible integrals (13.25), the
       logarithm of Z_N/N! (13.43), the pressure as a series in the activity (13.48) and its virial
-      expansion (13.46). The book works with a fixed number of particles. The statements are proved by
-      other arguments, named under fidelity.
+      expansion (13.46). The book works with a fixed number of particles and does not treat convergence,
+      which is part of the statements here. They are proved by other arguments, named under fidelity.
     author_endorsement: "not-contacted"
   - title: "Enumerative problems inspired by Mayer's theory of cluster integrals"
     authors:
@@ -51,7 +51,7 @@ sources:
     id: "arXiv:math/0401001"
     type: "article"
     location: "Electronic Journal of Combinatorics 11 (2004), #R32"
-    relationship: "formalizes"
+    relationship: "adapts"
     note: >-
       The two graph decompositions: the exponential formula (Theorem 1.2) and the equation of rooted
       connected graphs and blocks (Theorem 1.3), with weights that multiply over the blocks, here only
@@ -64,10 +64,11 @@ sources:
     id: "doi:10.1016/0031-9163(62)90198-1"
     type: "article"
     location: "Physics Letters 3, 50-51 (1962)"
-    relationship: "background"
+    relationship: "adapts"
     note: >-
-      The radius 1/(e C) of the expansion in the activity for repulsive interactions. Not read; known
-      through Procacci and Yuhjtman (2017) and Michelen and Perkins (2023).
+      The radius 1/(e C) of the expansion in the activity for repulsive interactions, proved here for real
+      activities z >= 0 and a finite volume, by an argument named under fidelity. Not read; known through
+      Procacci and Yuhjtman (2017) and Michelen and Perkins (2023).
     author_endorsement: "not-contacted"
 
 related_formalizations:
